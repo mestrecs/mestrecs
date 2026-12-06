@@ -1,6 +1,6 @@
 ### Hi, I'm Rodrigo
 
-I run a construction company in Curitiba, Brazil, and I build **[CYOU](https://www.cyou.com.br)**, the platform that runs it: finance, job sites, purchasing, invoices and a WhatsApp agent the whole team talks to.
+I run a construction company in Curitiba, Brazil, and I build **[CYOU](https://www.cyou.com.br/preview)**, the platform that runs it: finance, job sites, purchasing, invoices and a WhatsApp agent the whole team talks to.
 
 I don't type most of the code. Several AI coding chats (Claude Code, Codex, Gemini CLI) work on the same repo at the same time, and I built the guardrails that keep them from stepping on each other.
 
@@ -18,4 +18,4 @@ I don't type most of the code. Several AI coding chats (Claude Code, Codex, Gemi
 
 #### Find me
 
-Reddit [u/rodrigues_92](https://www.reddit.com/user/rodrigues_92) · [cyou.com.br](https://www.cyou.com.br)
+Reddit [u/rodrigues_92](https://www.reddit.com/user/rodrigues_92) · [cyou.com.br](https://www.cyou.com.br/preview)
